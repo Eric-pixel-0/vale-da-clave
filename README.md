@@ -4,5 +4,5 @@
     <img src="https://img.youtube.com/vi/BLIW6pbb_BA/hqdefault.jpg" alt="Assista ao vídeo" width="600">
   </a>
   <br>
-  ▶️ <b>Clique para assistir no YouTube</b>
+  <b>Clique para assistir no YouTube</b>
 </p>
